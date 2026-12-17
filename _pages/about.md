@@ -27,9 +27,24 @@ Hi! I am a fourth-year Computer Science / Applied Mathematics undergraduate stud
 * National Merit Scholarship Finalist ($2500 award)
 
 ## Publications
-* **Andrew Y. Zhou**, Sharvaree Vadgama, Sumanth Varambally, Peter Eckmann, Michael K. Gilson, Rose Yu, “ToolMol: Evolutionary Agentic Framework for Multi-objective Drug Discovery”, ***Spotlight** at ICML 2026 Workshop on Generative AI and Biology (GenBio). Under Review at ICLR 2027*. [https://arxiv.org/abs/2605.12784](https://arxiv.org/abs/2605.12784).
+* **Andrew Y. Zhou**, Sharvaree Vadgama, Sumanth Varambally, Peter Eckmann, Michael K. Gilson, Rose Yu, “ToolMol: Evolutionary Agentic Framework for Multi-objective Drug Discovery”, *International Conference on Learning Representations (ICLR) 2027*. [https://arxiv.org/abs/2605.12784](https://arxiv.org/abs/2605.12784).
 
-* Haokun Zhao, Sharvaree Vadgama, Kunhuan Liu, **Andrew Y. Zhou**, Michael K. Gilson, Rose Yu, “Synthesizability-Guided Discrete Diffusion Model for Molecular Generation”, *Under Review at ICLR 2027*. [https://openreview.net/pdf?id=3rOXjE7u4x](https://openreview.net/pdf?id=3rOXjE7u4x)
+* Haokun Zhao, Sharvaree Vadgama, Kunhuan Liu, **Andrew Y. Zhou**, Michael K. Gilson, Rose Yu, “Synthesizability-Guided Discrete Diffusion Model for Molecular Generation”, *Molecular Machine Learning Conference, MIT 2026*. [https://arxiv.org/abs/2612.20626](https://arxiv.org/abs/2612.20626)
+
+## Preprints
 
 * **Andrew Y. Zhou**, Peter Eckmann, Sumanth Varambally, Michael K. Gilson, Rose Yu, “MOLLEO+: Towards Optimized Use of LLMs for Drug Discovery”, *Preprint, 2025*. [https://azhou2023.github.io/assets/pdf/MOLLEO+.pdf](https://azhou2023.github.io/assets/pdf/MOLLEO+.pdf)
+
+## Presentations
+
+* Spotlight poster presentation at [<u>2026 ICML Generative and Agentic AI for Biology Workshop</u>](https://genbio-workshop.github.io/2026/)
+
+* Poster presentation at [<u>2026 ChemAI NYC symposium</u>](https://wp.nyu.edu/sccpc/chemai/)
+
+
+## Service
+* Reviewer, ICML Generative and Agentic AI for Biology Workshop 2026
+
+
+
 
